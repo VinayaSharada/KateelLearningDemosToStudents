@@ -38,10 +38,10 @@
           "readiness": "Classroom Ready"
         },
         {
-          "title": "In-Processing & Causal Fairness",
+          "title": "Fairness in Recruitment Screening",
           "level": "Advanced",
-          "summary": "Train fairness-aware machine learning models using in-processing constraints, adversarial debiasing, and causal counterfactual fairness DAGs on German Credit and Adult Income data.",
-          "teacherCue": "Teacher cue: Trace causal DAG confounding paths and train fairness-constrained classifiers using adversarial debiasing on German Credit and Adult Income data.",
+          "summary": "Audit a synthetic recruitment-screening process, compare a custom soft mutual-information in-processing penalty, and discuss held-out group metrics and limits.",
+          "teacherCue": "Inspect the historical-decision proxy label, audit pipeline stages, select eta on validation data, and interpret test metrics without claiming hiring or legal outcomes.",
           "duration": "30-45 min",
           "surface": "Colab + In-Browser Interactive",
           "mode": "Colab",
@@ -53,8 +53,8 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "fitml/lab02-causal-fairness/about.html",
-          "launchPath": "fitml/lab02-causal-fairness/index.html",
+          "aboutPath": "fitml/lab02-recruitment-fairness/index.html",
+          "launchPath": "fitml/lab02-recruitment-fairness/index.html",
           "readiness": "Classroom Ready"
         },
         {
@@ -4485,10 +4485,10 @@
       "readiness": "Classroom Ready"
     },
     {
-      "title": "In-Processing & Causal Fairness",
+      "title": "Fairness in Recruitment Screening",
       "level": "Advanced",
-      "summary": "Train fairness-aware machine learning models using in-processing constraints, adversarial debiasing, and causal counterfactual fairness DAGs on German Credit and Adult Income data.",
-      "teacherCue": "Teacher cue: Trace causal DAG confounding paths and train fairness-constrained classifiers using adversarial debiasing on German Credit and Adult Income data.",
+      "summary": "Audit a synthetic recruitment-screening process, compare a custom soft mutual-information in-processing penalty, and discuss held-out group metrics and limits.",
+      "teacherCue": "Inspect the historical-decision proxy label, audit pipeline stages, select eta on validation data, and interpret test metrics without claiming hiring or legal outcomes.",
       "duration": "30-45 min",
       "surface": "Colab + In-Browser Interactive",
       "mode": "Colab",
@@ -4500,8 +4500,8 @@
       "courseTitles": [
         "Fair Interpretable Trustworthy Machine Learning"
       ],
-      "aboutPath": "fitml/lab02-causal-fairness/about.html",
-      "launchPath": "fitml/lab02-causal-fairness/index.html",
+      "aboutPath": "fitml/lab02-recruitment-fairness/index.html",
+      "launchPath": "fitml/lab02-recruitment-fairness/index.html",
       "readiness": "Classroom Ready"
     },
     {

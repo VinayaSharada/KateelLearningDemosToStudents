@@ -15,7 +15,7 @@ Course 2 of 28,001: Algorithmic bias audits, causal fairness DAGs, LIME/SHAP int
 | Demo | About Demo | Launch Demo | Level |
 |------|------------|-------------|-------|
 | Algorithmic Bias Detection & Pre-Processing | [About Demo](/KateelLearningDemosToStudents/fitml/lab01-bias-detection/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab01-bias-detection/index.html) | Intermediate |
-| In-Processing & Causal Fairness | [About Demo](/KateelLearningDemosToStudents/fitml/lab02-causal-fairness/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab02-causal-fairness/index.html) | Advanced |
+| Fairness in Recruitment Screening | [About Demo](/KateelLearningDemosToStudents/fitml/lab02-recruitment-fairness/index.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab02-recruitment-fairness/index.html) | Advanced |
 | Feature Attribution (LIME & SHAP) | [About Demo](/KateelLearningDemosToStudents/fitml/lab03-lime-shap/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab03-lime-shap/index.html) | Intermediate |
 | Vision XAI & Adversarial Robustness | [About Demo](/KateelLearningDemosToStudents/fitml/lab04-adversarial-robustness/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab04-adversarial-robustness/index.html) | Advanced |
 | Interactive Algorithmic Fairness Simulator | [About Demo](/KateelLearningDemosToStudents/fairness-simulator-community/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fairness-simulator-community/index.html) | Intermediate |
