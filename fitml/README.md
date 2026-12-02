@@ -36,9 +36,10 @@ All datasets used in the notebooks and labs are located in [`fitml/data/`](data/
 
 ---
 
-## 🚀 Running the Notebooks
-Each notebook can be launched with a single click in Google Colab using the badges above, or executed locally:
+## 🚀 Student JupyterLab Notebooks
+The four student-facing notebooks are hosted in [`fitml/notebooks/`](notebooks/). Each has setup instructions, learning goals, saved outputs, and an end-to-end execution check. Use the Colab badges above or run them locally in JupyterLab:
 ```bash
-pip install -r requirements.txt # or: pip install numpy pandas scikit-learn matplotlib seaborn shap lime torch torchvision
-jupyter notebook fitml/notebooks/webinar_01_bias_detection_lab.ipynb
+python -m pip install jupyterlab numpy pandas matplotlib scikit-learn scipy shap lime torch
+jupyter lab fitml/notebooks
 ```
+Install only the packages named in a notebook's setup section if you prefer a smaller environment. Webinar 02's Fairlearn comparison is optional; its core lab does not require Fairlearn. Webinar 04 uses a small synthetic image dataset and downloads no pretrained weights.
