@@ -11,10 +11,10 @@
       "registeredDemos": "5",
       "catalogPath": "webinars/README.md",
       "assignments": [
-        "webinars/webinar-01/assignments/student/Webinar_01_Student_Assignment_Prompt.pdf",
-        "webinars/webinar-02/assignments/student/Webinar_02_Student_Assignment_Prompt.pdf",
-        "webinars/webinar-03/assignments/student/Webinar_03_Student_Assignment_Prompt.pdf",
-        "webinars/webinar-04/assignments/student/Webinar_04_Student_Assignment_Prompt.pdf"
+        "webinars/webinar-01/student/assignments/Webinar_01_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-02/student/assignments/Webinar_02_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-03/student/assignments/Webinar_03_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-04/student/assignments/Webinar_04_Student_Assignment_Prompt.pdf"
       ],
       "demos": [
         {
@@ -33,8 +33,8 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "webinars/webinar-01/lab/about.html",
-          "launchPath": "webinars/webinar-01/lab/index.html",
+          "aboutPath": "webinars/webinar-01/student/lab/about.html",
+          "launchPath": "webinars/webinar-01/student/lab/index.html",
           "readiness": "Classroom Ready"
         },
         {
@@ -53,8 +53,8 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "webinars/webinar-02/lab/index.html",
-          "launchPath": "webinars/webinar-02/notebooks/webinar_02_inprocessing_lab.ipynb",
+          "aboutPath": "webinars/webinar-02/student/lab/index.html",
+          "launchPath": "webinars/webinar-02/student/notebooks/webinar_02_inprocessing_lab.ipynb",
           "readiness": "Classroom Ready"
         },
         {
@@ -73,8 +73,8 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "webinars/webinar-03/lab/about.html",
-          "launchPath": "webinars/webinar-03/lab/index.html",
+          "aboutPath": "webinars/webinar-03/student/lab/about.html",
+          "launchPath": "webinars/webinar-03/student/lab/index.html",
           "readiness": "Classroom Ready"
         },
         {
@@ -93,8 +93,8 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "webinars/webinar-04/lab/about.html",
-          "launchPath": "webinars/webinar-04/lab/index.html",
+          "aboutPath": "webinars/webinar-04/student/lab/about.html",
+          "launchPath": "webinars/webinar-04/student/lab/index.html",
           "readiness": "Classroom Ready"
         },
         {
@@ -3716,8 +3716,8 @@
       "courseTitles": [
         "Fair Interpretable Trustworthy Machine Learning"
       ],
-      "aboutPath": "webinars/webinar-01/lab/about.html",
-      "launchPath": "webinars/webinar-01/lab/index.html",
+      "aboutPath": "webinars/webinar-01/student/lab/about.html",
+      "launchPath": "webinars/webinar-01/student/lab/index.html",
       "readiness": "Classroom Ready"
     },
     {
@@ -4318,8 +4318,8 @@
       "courseTitles": [
         "Fair Interpretable Trustworthy Machine Learning"
       ],
-      "aboutPath": "webinars/webinar-02/lab/index.html",
-      "launchPath": "webinars/webinar-02/notebooks/webinar_02_inprocessing_lab.ipynb",
+      "aboutPath": "webinars/webinar-02/student/lab/index.html",
+      "launchPath": "webinars/webinar-02/student/notebooks/webinar_02_inprocessing_lab.ipynb",
       "readiness": "Classroom Ready"
     },
     {
@@ -4338,8 +4338,8 @@
       "courseTitles": [
         "Fair Interpretable Trustworthy Machine Learning"
       ],
-      "aboutPath": "webinars/webinar-03/lab/about.html",
-      "launchPath": "webinars/webinar-03/lab/index.html",
+      "aboutPath": "webinars/webinar-03/student/lab/about.html",
+      "launchPath": "webinars/webinar-03/student/lab/index.html",
       "readiness": "Classroom Ready"
     },
     {
@@ -5786,8 +5786,8 @@
       "courseTitles": [
         "Fair Interpretable Trustworthy Machine Learning"
       ],
-      "aboutPath": "webinars/webinar-04/lab/about.html",
-      "launchPath": "webinars/webinar-04/lab/index.html",
+      "aboutPath": "webinars/webinar-04/student/lab/about.html",
+      "launchPath": "webinars/webinar-04/student/lab/index.html",
       "readiness": "Classroom Ready"
     },
     {

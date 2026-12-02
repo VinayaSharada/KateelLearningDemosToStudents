@@ -15,10 +15,10 @@ COURSE_PACKS = [
         "audience": "algorithmic fairness, causal DAGs, XAI (SHAP & LIME), adversarial robustness, trustworthy AI",
         "catalogPath": "webinars/README.md",
         "assignmentPaths": [
-            "webinars/webinar-01/assignments/student/Webinar_01_Student_Assignment_Prompt.pdf",
-            "webinars/webinar-02/assignments/student/Webinar_02_Student_Assignment_Prompt.pdf",
-            "webinars/webinar-03/assignments/student/Webinar_03_Student_Assignment_Prompt.pdf",
-            "webinars/webinar-04/assignments/student/Webinar_04_Student_Assignment_Prompt.pdf",
+            "webinars/webinar-01/student/assignments/Webinar_01_Student_Assignment_Prompt.pdf",
+            "webinars/webinar-02/student/assignments/Webinar_02_Student_Assignment_Prompt.pdf",
+            "webinars/webinar-03/student/assignments/Webinar_03_Student_Assignment_Prompt.pdf",
+            "webinars/webinar-04/student/assignments/Webinar_04_Student_Assignment_Prompt.pdf",
         ],
     },
     {

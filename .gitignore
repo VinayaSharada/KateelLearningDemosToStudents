@@ -84,3 +84,11 @@ logs
 *.csv
 !TreasuryAnalytics/ARAgingCollectionsPrioritizer/sample_ar_aging.csv
 !CFOPackV002/runtime-data/v2.1.0/*.csv
+
+# Keep local instructor-only webinar files and duplicate review decks out of the public repo.
+/webinars/webinar-*/assignments/instructor/
+/webinars/webinar-02/slides/* - Copy.pptx
+
+# Keep local instructor-only webinar files and duplicate review decks out of the public repo.
+/webinars/webinar-*/assignments/instructor/
+/webinars/webinar-02/slides/* - Copy.pptx
