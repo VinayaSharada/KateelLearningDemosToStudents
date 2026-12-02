@@ -16,12 +16,12 @@
       title: "Fair Interpretable Trustworthy Machine Learning",
       path: "courses/fitml.html",
       audience: "algorithmic fairness, causal DAGs, XAI (SHAP & LIME), adversarial robustness, trustworthy AI",
-      catalogPath: "fitml/README.md",
+      catalogPath: "webinars/README.md",
       assignmentPaths: [
-        "fitml/assignments/Webinar_01_Student_Assignment_Prompt.pdf",
-        "fitml/assignments/Webinar_02_Student_Assignment_Prompt.pdf",
-        "fitml/assignments/Webinar_03_Student_Assignment_Prompt.pdf",
-        "fitml/assignments/Webinar_04_Student_Assignment_Prompt.pdf"
+        "webinars/webinar-01/assignments/student/Webinar_01_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-02/assignments/student/Webinar_02_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-03/assignments/student/Webinar_03_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-04/assignments/student/Webinar_04_Student_Assignment_Prompt.pdf"
       ]
     },
     {

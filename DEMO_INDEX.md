@@ -14,10 +14,10 @@ Course 2 of 28,001: Algorithmic bias audits, causal fairness DAGs, LIME/SHAP int
 
 | Demo | About Demo | Launch Demo | Level |
 |------|------------|-------------|-------|
-| Algorithmic Bias Detection & Pre-Processing | [About Demo](/KateelLearningDemosToStudents/fitml/lab01-bias-detection/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab01-bias-detection/index.html) | Intermediate |
-| Fairness in Recruitment Screening | [About Demo](/KateelLearningDemosToStudents/fitml/lab02-recruitment-fairness/index.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab02-recruitment-fairness/index.html) | Advanced |
-| Feature Attribution (LIME & SHAP) | [About Demo](/KateelLearningDemosToStudents/fitml/lab03-lime-shap/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab03-lime-shap/index.html) | Intermediate |
-| Vision XAI & Adversarial Robustness | [About Demo](/KateelLearningDemosToStudents/fitml/lab04-adversarial-robustness/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fitml/lab04-adversarial-robustness/index.html) | Advanced |
+| Algorithmic Bias Detection & Pre-Processing | [About Demo](/KateelLearningDemosToStudents/webinars/webinar-01/lab/about.html) | [Launch Demo](/KateelLearningDemosToStudents/webinars/webinar-01/lab/index.html) | Intermediate |
+| Fairness in Recruitment Screening | [About Demo](/KateelLearningDemosToStudents/webinars/webinar-02/lab/index.html) | [Launch Demo](/KateelLearningDemosToStudents/webinars/webinar-02/lab/index.html) | Advanced |
+| Feature Attribution (LIME & SHAP) | [About Demo](/KateelLearningDemosToStudents/webinars/webinar-03/lab/about.html) | [Launch Demo](/KateelLearningDemosToStudents/webinars/webinar-03/lab/index.html) | Intermediate |
+| Vision XAI & Adversarial Robustness | [About Demo](/KateelLearningDemosToStudents/webinars/webinar-04/lab/about.html) | [Launch Demo](/KateelLearningDemosToStudents/webinars/webinar-04/lab/index.html) | Advanced |
 | Interactive Algorithmic Fairness Simulator | [About Demo](/KateelLearningDemosToStudents/fairness-simulator-community/about.html) | [Launch Demo](/KateelLearningDemosToStudents/fairness-simulator-community/index.html) | Intermediate |
 
 ## 🏦 Treasury Management (9 demos)

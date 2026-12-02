@@ -9,12 +9,12 @@
       "subtitle": "Algorithmic bias detection, causal fairness DAGs, LIME/SHAP interpretability, and vision adversarial robustness for trustworthy AI.",
       "pagePath": "courses/fitml.html",
       "registeredDemos": "5",
-      "catalogPath": "fitml/README.md",
+      "catalogPath": "webinars/README.md",
       "assignments": [
-        "fitml/assignments/Webinar_01_Student_Assignment_Prompt.pdf",
-        "fitml/assignments/Webinar_02_Student_Assignment_Prompt.pdf",
-        "fitml/assignments/Webinar_03_Student_Assignment_Prompt.pdf",
-        "fitml/assignments/Webinar_04_Student_Assignment_Prompt.pdf"
+        "webinars/webinar-01/assignments/student/Webinar_01_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-02/assignments/student/Webinar_02_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-03/assignments/student/Webinar_03_Student_Assignment_Prompt.pdf",
+        "webinars/webinar-04/assignments/student/Webinar_04_Student_Assignment_Prompt.pdf"
       ],
       "demos": [
         {
@@ -33,15 +33,15 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "fitml/lab01-bias-detection/about.html",
-          "launchPath": "fitml/lab01-bias-detection/index.html",
+          "aboutPath": "webinars/webinar-01/lab/about.html",
+          "launchPath": "webinars/webinar-01/lab/index.html",
           "readiness": "Classroom Ready"
         },
         {
           "title": "Fairness in Recruitment Screening",
           "level": "Advanced",
-          "summary": "Audit a synthetic recruitment-screening process, compare a custom soft mutual-information in-processing penalty, and discuss held-out group metrics and limits.",
-          "teacherCue": "Inspect the historical-decision proxy label, audit pipeline stages, select eta on validation data, and interpret test metrics without claiming hiring or legal outcomes.",
+          "summary": "Audit a synthetic recruitment-screening process, compare a custom soft-MI in-processing penalty, and discuss held-out group metrics and limits.",
+          "teacherCue": "Teacher cue: Inspect the historical-decision proxy label, audit pipeline stages, select eta on validation data, and interpret test metrics without claiming hiring or legal outcomes.",
           "duration": "30-45 min",
           "surface": "Colab + In-Browser Interactive",
           "mode": "Colab",
@@ -53,8 +53,8 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "fitml/lab02-recruitment-fairness/index.html",
-          "launchPath": "fitml/lab02-recruitment-fairness/index.html",
+          "aboutPath": "webinars/webinar-02/lab/index.html",
+          "launchPath": "webinars/webinar-02/notebooks/webinar_02_inprocessing_lab.ipynb",
           "readiness": "Classroom Ready"
         },
         {
@@ -73,8 +73,8 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "fitml/lab03-lime-shap/about.html",
-          "launchPath": "fitml/lab03-lime-shap/index.html",
+          "aboutPath": "webinars/webinar-03/lab/about.html",
+          "launchPath": "webinars/webinar-03/lab/index.html",
           "readiness": "Classroom Ready"
         },
         {
@@ -93,8 +93,8 @@
           "courseTitles": [
             "Fair Interpretable Trustworthy Machine Learning"
           ],
-          "aboutPath": "fitml/lab04-adversarial-robustness/about.html",
-          "launchPath": "fitml/lab04-adversarial-robustness/index.html",
+          "aboutPath": "webinars/webinar-04/lab/about.html",
+          "launchPath": "webinars/webinar-04/lab/index.html",
           "readiness": "Classroom Ready"
         },
         {
@@ -3716,8 +3716,8 @@
       "courseTitles": [
         "Fair Interpretable Trustworthy Machine Learning"
       ],
-      "aboutPath": "fitml/lab01-bias-detection/about.html",
-      "launchPath": "fitml/lab01-bias-detection/index.html",
+      "aboutPath": "webinars/webinar-01/lab/about.html",
+      "launchPath": "webinars/webinar-01/lab/index.html",
       "readiness": "Classroom Ready"
     },
     {
@@ -4303,6 +4303,26 @@
       "readiness": "Classroom Ready"
     },
     {
+      "title": "Fairness in Recruitment Screening",
+      "level": "Advanced",
+      "summary": "Audit a synthetic recruitment-screening process, compare a custom soft-MI in-processing penalty, and discuss held-out group metrics and limits.",
+      "teacherCue": "Teacher cue: Inspect the historical-decision proxy label, audit pipeline stages, select eta on validation data, and interpret test metrics without claiming hiring or legal outcomes.",
+      "duration": "30-45 min",
+      "surface": "Colab + In-Browser Interactive",
+      "mode": "Colab",
+      "courseSlug": "fitml",
+      "courseTitle": "Fair Interpretable Trustworthy Machine Learning",
+      "courseSlugs": [
+        "fitml"
+      ],
+      "courseTitles": [
+        "Fair Interpretable Trustworthy Machine Learning"
+      ],
+      "aboutPath": "webinars/webinar-02/lab/index.html",
+      "launchPath": "webinars/webinar-02/notebooks/webinar_02_inprocessing_lab.ipynb",
+      "readiness": "Classroom Ready"
+    },
+    {
       "title": "Feature Attribution (LIME & SHAP)",
       "level": "Intermediate",
       "summary": "Audit black-box models using Shapley values (SHAP) and local surrogate models (LIME) to deliver stakeholder-ready prediction attributions and detect spurious correlations.",
@@ -4318,8 +4338,8 @@
       "courseTitles": [
         "Fair Interpretable Trustworthy Machine Learning"
       ],
-      "aboutPath": "fitml/lab03-lime-shap/about.html",
-      "launchPath": "fitml/lab03-lime-shap/index.html",
+      "aboutPath": "webinars/webinar-03/lab/about.html",
+      "launchPath": "webinars/webinar-03/lab/index.html",
       "readiness": "Classroom Ready"
     },
     {
@@ -4482,26 +4502,6 @@
       ],
       "aboutPath": "TechUseCaseDemos/GreeksCalculator/about.html",
       "launchPath": "TechUseCaseDemos/GreeksCalculator/index.html",
-      "readiness": "Classroom Ready"
-    },
-    {
-      "title": "Fairness in Recruitment Screening",
-      "level": "Advanced",
-      "summary": "Audit a synthetic recruitment-screening process, compare a custom soft mutual-information in-processing penalty, and discuss held-out group metrics and limits.",
-      "teacherCue": "Inspect the historical-decision proxy label, audit pipeline stages, select eta on validation data, and interpret test metrics without claiming hiring or legal outcomes.",
-      "duration": "30-45 min",
-      "surface": "Colab + In-Browser Interactive",
-      "mode": "Colab",
-      "courseSlug": "fitml",
-      "courseTitle": "Fair Interpretable Trustworthy Machine Learning",
-      "courseSlugs": [
-        "fitml"
-      ],
-      "courseTitles": [
-        "Fair Interpretable Trustworthy Machine Learning"
-      ],
-      "aboutPath": "fitml/lab02-recruitment-fairness/index.html",
-      "launchPath": "fitml/lab02-recruitment-fairness/index.html",
       "readiness": "Classroom Ready"
     },
     {
@@ -5786,8 +5786,8 @@
       "courseTitles": [
         "Fair Interpretable Trustworthy Machine Learning"
       ],
-      "aboutPath": "fitml/lab04-adversarial-robustness/about.html",
-      "launchPath": "fitml/lab04-adversarial-robustness/index.html",
+      "aboutPath": "webinars/webinar-04/lab/about.html",
+      "launchPath": "webinars/webinar-04/lab/index.html",
       "readiness": "Classroom Ready"
     },
     {

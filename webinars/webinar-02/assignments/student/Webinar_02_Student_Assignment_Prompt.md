@@ -19,7 +19,7 @@ Historical advancement is a **proxy label for a prior human decision**, not a me
 
 ## Required work
 
-Use [`webinar_02_inprocessing_lab.ipynb`](../notebooks/webinar_02_inprocessing_lab.ipynb) and submit the completed notebook plus a short written analysis.
+Use [`webinar_02_inprocessing_lab.ipynb`](../../notebooks/webinar_02_inprocessing_lab.ipynb) and submit the completed notebook plus a short written analysis.
 
 1. **Describe the decision and label.** Identify the role-related evidence, the proxy-like features, the historical advancement label, and assumptions built into the synthetic generator.
 2. **Audit the baseline.** Report group counts and both group selection rates. Compute:
@@ -62,4 +62,4 @@ Submit a concise report (about 1–2 pages) containing:
 
 ## Suggested reading
 
-Use Tutorial 1 for selection rates and ratio direction, Tutorial 3 for TPR/FPR, and Tutorial 5 for the mutual-information objective in the [mathematical tutorials self-study guide](../guides/Theoretical_Foundations_and_Mathematical_Tutorials.pdf).
+Use Tutorial 1 for selection rates and ratio direction, Tutorial 3 for TPR/FPR, and Tutorial 5 for the mutual-information objective in the [mathematical tutorials self-study guide](../../../shared/references/Theoretical_Foundations_and_Mathematical_Tutorials.pdf).
