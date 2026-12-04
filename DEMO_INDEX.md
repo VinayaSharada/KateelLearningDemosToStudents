@@ -148,12 +148,13 @@ AI governance, regulatory tracking, public-sector governance, alert triage, and 
 | AI Regulatory Tracker | [About Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/AIRegulatoryTracker/about.html) | [Launch Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/AIRegulatoryTracker/index.html) | Intermediate |
 | Public Policy Governance | [About Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/PublicPolicyGovernance/about.html) | [Launch Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/PublicPolicyGovernance/index.html) | Advanced |
 
-## 📝 RAG & NLP (11 demos)
+## 📝 RAG & NLP (12 demos)
 
 Retrieval-augmented generation, document QA, summarization, voice notes, and knowledge-assistant demos.
 
 | Demo | About Demo | Launch Demo | Level |
 |------|------------|-------------|-------|
+| Enterprise 6-RAG & Channel Workbench | [About Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/RAGSolutions/EnterpriseRAGWorkbench/about.html) | [Launch Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/RAGSolutions/EnterpriseRAGWorkbench/index.html) | All Levels |
 | AI Content Summarizer | [About Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/AIContentSummarizer/about.html) | [Launch Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/AIContentSummarizer/index.html) | Intermediate |
 | AI Summarizer001 | [About Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/AISummarizer001/about.html) | [Launch Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/AISummarizer001/index.html) | Intermediate |
 | Lite Parse | [About Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/LiteParseDemo/about.html) | [Launch Demo](/KateelLearningDemosToStudents/TechUseCaseDemos/LiteParseDemo/index.html) | All Levels |

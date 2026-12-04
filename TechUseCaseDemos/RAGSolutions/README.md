@@ -24,6 +24,7 @@ open TechUseCaseDemos/RAGSolutions/VoiceStandardRAG/index.html
 
 | Demo | Type | Document Upload | Voice I/O | Key Feature |
 |------|------|-----------------|-----------|-------------|
+| [Enterprise 6-RAG Workbench](EnterpriseRAGWorkbench/) | Multi-Archetype + Channels | ✅ | ✅ | Compares CAG, Naive Vector, Hybrid BM25+Cosine, PageIndex Tree, GraphRAG, CRAG & Voice Echo across 7 enterprise cases |
 | [Standard RAG](StandardRAG/) | Text-based | ✅ | ❌ | Keyword retrieval |
 | [Graph RAG](GraphRAG/) | Graph-based | ❌ | ❌ | Knowledge traversal |
 | [PageIndex RAG](PageIndexRAG/) | Index-based | ✅ | ❌ | Precise citations |

@@ -1159,6 +1159,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://vinayasharada.github.io/KateelLearningDemosToStudents/TechUseCaseDemos/RAGSolutions/EnterpriseRAGWorkbench/about.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vinayasharada.github.io/KateelLearningDemosToStudents/TechUseCaseDemos/RAGSolutions/EnterpriseRAGWorkbench/index.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://vinayasharada.github.io/KateelLearningDemosToStudents/TechUseCaseDemos/RAGSolutions/GraphRAG/about.html</loc>
     <lastmod>2026-07-04</lastmod>
     <changefreq>monthly</changefreq>

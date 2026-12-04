@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="../../../assets/analytics.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise 6-RAG &amp; Voice Workbench - KateelLearningDemos</title>
+  <meta name="description" content="Side-by-side interactive browser comparison of Direct CAG, Naive Vector, Hybrid Metadata (BM25+Cosine), Vectorless Tree (PageIndex), GraphRAG, Agentic CRAG, and Voice/Text channels across 7 enterprise workflows.">
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <link rel="stylesheet" href="../../../assets/demo-shell.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../../../assets/site.js"></script>
+</head>
+<body>
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="brand" href="../../../index.html">KateelLearningDemos</a>
+    <div class="nav-links">
+      <a class="nav-link" href="../../../index.html">Home</a>
+      <details class="nav-dropdown">
+        <summary class="nav-link">Courses</summary>
+        <div class="dropdown-content" role="menu">
+          <a class="dropdown-link" href="../../../courses/treasury-management.html"><span>🏦</span>Treasury</a>
+          <a class="dropdown-link" href="../../../courses/ai-ml-workflows.html"><span>🤖</span>AI/ML</a>
+          <a class="dropdown-link" href="../../../courses/risk-management.html"><span>⚠️</span>Risk</a>
+          <a class="dropdown-link" href="../../../courses/quant-finance.html"><span>💰</span>Quant</a>
+          <a class="dropdown-link" href="../../../courses/cybersecurity.html"><span>🔐</span>Cyber</a>
+          <a class="dropdown-link" href="../../../courses/compliance.html"><span>📋</span>Compliance</a>
+          <a class="dropdown-link active" href="../../../courses/rag-nlp.html"><span>📝</span>RAG/NLP</a>
+          <a class="dropdown-link" href="../../../courses/banking.html"><span>🏦</span>Banking</a>
+        </div>
+      </details>
+      <a class="nav-link" href="about.html">About Demo</a>
+      <a class="nav-link" href="../../../courses/rag-nlp.html">RAG/NLP</a>
+      <a class="nav-link" href="https://github.com/VinayaSharada/KateelLearningDemosToStudents" target="_blank" rel="noopener">GitHub</a>
+      <a class="nav-link nav-cta" href="index.html">Launch Demo</a>
+    </div>
+  </div>
+</nav>
+
+<div class="demo-context-strip" role="note">
+  <strong>Executive Ed &amp; Classroom Mode:</strong> Compare all 6 RAG architectures plus Async / Text Chat / Real-Time Voice channels in one click with zero API keys. Start with <a href="about.html">About Demo</a> or jump straight into a workflow scenario below.
+</div>
+
+<main class="container demo-shell">
+  <section class="demo-hero">
+    <p class="demo-kicker">RAG &amp; NLP • Executive Ed M3 &amp; M5 • Browser + Voice</p>
+    <h1>Enterprise 6-RAG &amp; Channel Workbench</h1>
+    <p class="demo-lede">Execute all 6 RAG archetypes side-by-side (Direct CAG, Naive Vector, Hybrid Metadata, Vectorless PageIndex Tree, Multi-Hop GraphRAG, Corrective CRAG) plus Voice Echo Read-Back on realistic enterprise traps.</p>
+    <div class="cta-buttons">
+      <a class="btn btn-primary" href="about.html">Open About Demo</a>
+      <a class="btn btn-secondary" href="README.md">Read README</a>
+      <a class="btn btn-secondary" href="../../../courses/rag-nlp.html">View RAG/NLP Course</a>
+    </div>
+  </section>
+
+  <section class="ew-workbench" id="workbench">
+    <div class="ew-preset-bar" role="group" aria-label="Enterprise scenario presets" id="preset-bar"></div>
+
+    <div class="ew-controls">
+      <div class="ew-field">
+        <label for="role-select">Caller Identity / Role ACL</label>
+        <select id="role-select">
+          <option value="default">Scenario Default Role</option>
+          <option value="exec_sponsor">exec_sponsor (CXO / Restricted Audit)</option>
+          <option value="legal">legal (Counsel / Compliance)</option>
+          <option value="security_agent">security_agent (InfoSec Vault)</option>
+          <option value="intern_public">intern_public (Minimum Read Role)</option>
+        </select>
+      </div>
+      <div class="ew-field ew-query-wrap">
+        <label for="query-input">Enterprise Query (Editable or Voice Spoken)</label>
+        <div class="ew-query-row">
+          <input type="text" id="query-input" placeholder="Enter question or select a scenario above...">
+          <button id="run-btn" class="ew-btn ew-btn-primary">▶ Compare All 6 RAGs</button>
+        </div>
+      </div>
+      <div class="ew-field ew-actions">
+        <label>Voice / Data / Export</label>
+        <div class="ew-btn-row">
+          <button id="mic-btn" class="ew-btn ew-btn-voice" title="Requires Chrome/Edge SpeechRecognition">🎙️ Speak Query</button>
+          <button id="speak-btn" class="ew-btn ew-btn-secondary">🔊 Voice Read-Back</button>
+          <button id="barge-btn" class="ew-btn ew-btn-amber">✋ Simulate Barge-In</button>
+          <input type="file" id="file-input" accept=".txt,.json" style="display:none">
+          <button id="upload-btn" class="ew-btn ew-btn-secondary">📄 Add Custom Doc</button>
+          <button id="export-btn" class="ew-btn ew-btn-secondary">⬇ Export Trace JSON</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ew-status-strip" id="status-strip">
+      Ready — select a module scenario above and click <strong>Compare All 6 RAGs</strong> to expose Naive traps vs. governed architectures.
+    </div>
+
+    <div class="ew-cards-grid" id="rag-results"></div>
+
+    <div class="ew-bottom-grid">
+      <div class="ew-panel">
+        <h3>🕸️ Interactive GraphRAG Traversal &amp; Source Register</h3>
+        <div id="graph-view" class="ew-graph-view"></div>
+        <details class="ew-details">
+          <summary>Inspect Underlying Document Corpus (Active vs. Retired / Restricted Traps)</summary>
+          <div id="corpus-view" class="ew-corpus-view"></div>
+        </details>
+      </div>
+
+      <div class="ew-panel">
+        <h3>💬 Channel Architecture Comparison: Async Docs vs. Text Chat vs. Voice Bot (&lt;600ms)</h3>
+        <div id="channel-view" class="ew-channel-view"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <p class="section-kicker">Classroom teaching sequence</p>
+      <h2>How to run this demo in 6 minutes</h2>
+    </div>
+    <div class="card-grid">
+      <article class="info-card">
+        <h3>1. Pick the trap</h3>
+        <p>Click <strong>M3.4 SCM C1 vs C2</strong> or <strong>M5.3 Onboarding V-TRIAD</strong>. Ask participants what a naive chatbot would retrieve first.</p>
+      </article>
+      <article class="info-card">
+        <h3>2. Expose the naive failure</h3>
+        <p>Show Card <code>1. Naive Vector</code> pulling retired Clause C1 (or HR PII vault) because cosine similarity ignores dates and roles.</p>
+      </article>
+      <article class="info-card">
+        <h3>3. Apply the simplest fix</h3>
+        <p>Compare Card <code>2. Hybrid Metadata</code>, Card <code>3. PageIndex Section Tree</code>, and Card <code>4. GraphRAG</code>. Note where Hybrid already wins vs. where Graph edges are required.</p>
+      </article>
+      <article class="info-card">
+        <h3>4. Test Voice Read-Back</h3>
+        <p>Click <strong>Voice Read-Back</strong> then <strong>Simulate Barge-In</strong> to show how speech channels echo exact IDs and abort TTS safely within 600ms.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
